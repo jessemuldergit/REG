@@ -113,10 +113,9 @@ if (!(Test-Path $DriverPath$ImageFileNameDL)){Copy-Item -Path C:\OSDCloud\OS\$Im
 }
 #===================
 
-if($GroupTag -eq 'leen-wk-1'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
-if($GroupTag -eq 'leen-wk-2'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
-if($GroupTag -eq 'leen-wk-3'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
-if($GroupTag -eq 'leen-wk-4'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
+if($GroupTag -eq 'MobieleWerkplek'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
+if($GroupTag -eq 'ClassicMobieleWerkplek'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
+if($GroupTag -eq 'SharedUserDevice'){Dism /image:C:\ /Set-InputLocale:0413:00020409}
 
 Restart-Computer
 }
